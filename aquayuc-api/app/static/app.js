@@ -33,7 +33,7 @@ h+=`<div class="card"><h2>Cola de revisión humana · ${Q.length} sitios</h2>`+(
 $('app').innerHTML=h}
 $('mu').onchange=$('sb').onchange=$('pm').onchange=draw;
 $('tabs').onclick=e=>{const t=e.target.dataset.t;if(t){tab=t;[...$('tabs').children].forEach(b=>b.classList.toggle('on',b.dataset.t==t));draw()}};
-$('pr').onclick=()=>window.print();
+$('pr').onclick=reporte;
 (async()=>{[DATA,CRIT]=await Promise.all([fetch('/api/sitios').then(r=>r.json()),fetch('/api/criterios').then(r=>r.json())]);poblar();$('pm').value='no3';draw()})();
 
 async function evo(R,p){
@@ -50,8 +50,29 @@ let g=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Evolución anual de $
 ticks.forEach(v=>{g+=`<line x1="${L}" x2="${W-Rr}" y1="${Y(v)}" y2="${Y(v)}" stroke="var(--line)"/><text x="${L-6}" y="${Y(v)+4}" font-size="11" text-anchor="end" fill="var(--mut)">${v}</text>`});
 S.referencias.filter(r=>r.valor>=lo&&r.valor<=hi).forEach(r=>{g+=`<line x1="${L}" x2="${W-Rr}" y1="${Y(r.valor)}" y2="${Y(r.valor)}" stroke="var(--q4)" stroke-dasharray="5 4" opacity=".8"/><text x="${W-Rr-4}" y="${Y(r.valor)-4}" font-size="10" text-anchor="end" fill="var(--q4)">${esc(r.etiqueta)}</text>`});
 S.anios.forEach((y,i)=>{g+=`<text x="${X(i)}" y="${H-B+16}" font-size="11" text-anchor="middle" fill="var(--mut)">${y}</text><text x="${X(i)}" y="${H-B+30}" font-size="10" text-anchor="middle" fill="var(--mut)">n=${S.n[i]}</text>`});
-S.sitios.forEach(s=>{const on=s.clave==sel;g+=`<polyline fill="none" stroke="${on?'var(--q3)':'var(--pri2)'}" stroke-width="${on?2.5:1}" opacity="${on?1:.35}" points="${s.puntos.map(x=>X(x[0]-S.anios[0])+','+Y(x[1])).join(' ')}"><title>${esc(s.clave)} · ${esc(cap(s.municipio))}</title></polyline>`;if(on)s.puntos.forEach(x=>{g+=`<circle cx="${X(x[0]-S.anios[0])}" cy="${Y(x[1])}" r="3.5" fill="${x[2]?'var(--card)':'var(--q3)'}" stroke="var(--q3)"/>`})});
+S.sitios.forEach(s=>{const on=s.clave==sel;g+=`<polyline fill="none" stroke="${on?'var(--ln-sel)':'var(--ln-sitio)'}" stroke-width="${on?3:1.2}" opacity="${on?1:.45}" points="${s.puntos.map(x=>X(x[0]-S.anios[0])+','+Y(x[1])).join(' ')}"><title>${esc(s.clave)} · ${esc(cap(s.municipio))}</title></polyline>`;if(on)s.puntos.forEach(x=>{g+=`<circle cx="${X(x[0]-S.anios[0])}" cy="${Y(x[1])}" r="3.5" fill="${x[2]?'var(--card)':'var(--ln-sel)'}" stroke="var(--ln-sel)"/>`})});
 const mp=S.anios.map((y,i)=>S.mediana[i]==null?null:[X(i),Y(S.mediana[i])]).filter(Boolean);
-g+=`<polyline fill="none" stroke="var(--pri)" stroke-width="3" points="${mp.map(x=>x.join(',')).join(' ')}"/>`+mp.map(x=>`<circle cx="${x[0]}" cy="${x[1]}" r="4" fill="var(--pri)"/>`).join('')+'</svg>';
-return `<div class="card"><h2>Evolución anual 2012-2022 · ${esc(S.nombre)} (${esc(S.unidad)})${lg?' · escala logarítmica':''}</h2><div class="row noprint" style="margin-bottom:8px"><label>Resaltar sitio<select id="ss"><option value="">Ninguno</option>${S.sitios.map(s=>`<option value="${esc(s.clave)}" ${s.clave==sel?'selected':''}>${esc(s.clave)} · ${esc(cap(s.municipio))}</option>`).join('')}</select></label></div>${g}<div class="leg"><span>${dot('var(--pri)')}Mediana anual</span><span>${dot('var(--pri2)')}Cada sitio (${S.sitios.length})</span>${sel?`<span>${dot('var(--q3)')}Sitio resaltado</span>`:''}<span>${dot('var(--q4)')}Referencias de CONAGUA</span></div><p class="note">${esc(S.nota)} Las líneas unen los años con dato; los años sin muestreo quedan sin punto.</p></div>`}
+g+=`<polyline fill="none" stroke="var(--ln-med)" stroke-width="3.5" points="${mp.map(x=>x.join(',')).join(' ')}"/>`+mp.map(x=>`<circle cx="${x[0]}" cy="${x[1]}" r="4.5" fill="var(--ln-med)"/>`).join('')+'</svg>';
+return `<div class="card"><h2>Evolución anual 2012-2022 · ${esc(S.nombre)} (${esc(S.unidad)})${lg?' · escala logarítmica':''}</h2><div class="row noprint" style="margin-bottom:8px"><label>Resaltar sitio<select id="ss"><option value="">Ninguno</option>${S.sitios.map(s=>`<option value="${esc(s.clave)}" ${s.clave==sel?'selected':''}>${esc(s.clave)} · ${esc(cap(s.municipio))}</option>`).join('')}</select></label></div>${g}<div class="leg"><span>${dot('var(--ln-med)')}Mediana anual</span><span>${dot('var(--ln-sitio)')}Cada sitio (${S.sitios.length})</span>${sel?`<span>${dot('var(--ln-sel)')}Sitio resaltado</span>`:''}<span>${dot('var(--q4)')}Referencias de CONAGUA</span></div><p class="note">${esc(S.nota)} Las líneas unen los años con dato; los años sin muestreo quedan sin punto.</p></div>`}
 document.addEventListener('change',e=>{if(e.target.id=='ss'){sel=e.target.value;draw()}});
+
+function reporte(){
+const mu=$('mu').value,sb=$('sb').value,R=DATA.filter(r=>(!mu||r.municipio===mu)&&(!sb||r.subtipo===sb));
+const Q=R.filter(r=>r.semaforo&&r.semaforo!='VERDE').sort((a,b)=>(b.semaforo=='ROJO')-(a.semaforo=='ROJO')||a.municipio.localeCompare(b.municipio,'es'));
+const rj=Q.filter(r=>r.semaforo=='ROJO').length,am=Q.length-rj,ln=n=>'<div class="ln"></div>'.repeat(n);
+const fecha=new Date().toLocaleDateString('es-MX',{day:'numeric',month:'long',year:'numeric'});
+const ev=(r,c)=>{const k={AS:'as',NO3:'no3',FE:'fe'}[c];return k&&r[k]!=null?`${CN[c][0]} ${r[k]} mg/L (${r['q_'+k]})`:((CN[c]||[c])[0]+' fuera de rango según CONAGUA')};
+const al=(r,i)=>{const cs=(r.contaminantes||'').split(',').map(x=>x.trim()).filter(Boolean),rojo=r.semaforo=='ROJO';
+return `<section class="al ${rojo?'rojo':'amar'}"><div class="al-h"><span class="tg ${rojo?'r':'a'}">${rojo?'ROJO':'AMARILLO'}</span> <b>${i+1}. ${esc(cap(r.sitio).slice(0,70))}</b> · ${esc(cap(r.municipio))} · ${esc(r.clave)} · ${esc(cap(r.subtipo))}</div>
+<p><b>Motivo:</b> ${cs.map(c=>esc((CN[c]||[c])[0])).join(', ')||'no especificado'}</p>
+<p><b>Evidencia:</b> ${cs.map(c=>esc(ev(r,c))).join('; ')||'sin detalle'}</p>
+<p><b>Valores 2012-2025:</b> nitratos ${r.no3??'—'} mg/L · coliformes fecales ${r.cf??'—'} NMP/100 mL</p>
+<p><b>Siguiente comprobación sugerida:</b> ${esc([...new Set(cs.map(c=>(CN[c]||[,'Consultar el informe técnico de CONAGUA.'])[1]))].join(' ')||'Consultar el informe técnico de CONAGUA.')}</p>
+<div class="reg"><div class="est"><b>Estado del tratamiento:</b> &#9744; Pendiente &nbsp; &#9744; En proceso &nbsp; &#9744; Resuelto &nbsp; &#9744; Sin acción posible</div>
+<div class="two"><span>Responsable: <i></i></span><span>Fecha de inicio: <i></i></span><span>Próximo seguimiento: <i></i></span></div>
+<b>Acciones realizadas</b>${ln(3)}<b>Resultado y observaciones</b>${ln(2)}</div></section>`};
+$('reporte').innerHTML=`<h1>AquaYuc · Reporte de alertas y seguimiento</h1><p class="meta">Generado el ${fecha} · Municipio: ${mu?esc(cap(mu)):'todos'} · Tipo de sitio: ${sb?esc(cap(sb)):'todos'} · Fuente: CONAGUA, Calidad del Agua Subterránea 2012-2025</p>
+<p><b>${Q.length}</b> alertas: <span class="tg r">${rj} rojas</span> <span class="tg a">${am} amarillas</span></p><div class="firma"><span>Responsable del reporte: <i></i></span><span>Fecha de revisión: <i></i></span></div>`
++(Q.length?Q.map(al).join(''):'<p>No hay alertas amarillas ni rojas en el perímetro seleccionado.</p>')
++'<p class="pie">Las clasificaciones y el semáforo son los publicados por CONAGUA. Cada alerta requiere validación de una persona; este reporte no sustituye el informe técnico.</p>';
+window.print()}
