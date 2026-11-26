@@ -1,0 +1,863 @@
+tabla,clave,anio,valor,no_detectado,clase
+col,OCPYU4890,2012,1.1,True,Excelente
+col,OCPYU4890,2013,11.0,True,Excelente
+col,OCPYU4890,2017,11.0,True,Excelente
+col,OCPYU4890,2018,11.0,True,Excelente
+col,OCPYU4890,2021,11.0,True,Excelente
+col,OCPYU4890,2022,11.0,True,Excelente
+col,OCPYU4917,2013,1.1,True,Excelente
+col,OCPYU4917,2014,1.1,True,Excelente
+col,OCPYU4917,2015,11.0,True,Excelente
+col,OCPYU4918W1,2013,10.0,False,Buena calidad
+col,OCPYU4918W1,2014,1914.0,False,Contaminada
+col,OCPYU4918W1,2015,479.5,False,Aceptable
+col,OCPYU4918W1,2016,624.0,False,Aceptable
+col,OCPYU4918W1,2017,3654.0,False,Contaminada
+col,OCPYU4918W1,2018,123.495,False,Buena calidad
+col,OCPYU4918W1,2020,40.0,False,Buena calidad
+col,OCPYU4919W1,2013,548.0,False,Aceptable
+col,OCPYU4919W1,2014,579.5,False,Aceptable
+col,OCPYU4919W1,2015,359.0,False,Aceptable
+col,OCPYU4919W1,2016,573.0,False,Aceptable
+col,OCPYU4919W1,2017,201.0,False,Aceptable
+col,OCPYU4919W1,2018,171.0,False,Buena calidad
+col,OCPYU4919W1,2020,40.0,False,Buena calidad
+col,OCPYU4919W1,2022,4.0,False,Buena calidad
+col,OCPYU4920,2012,1.1,True,Excelente
+col,OCPYU4920,2013,11.0,True,Excelente
+col,OCPYU4920,2014,9.0,False,Buena calidad
+col,OCPYU4920,2015,11.0,True,Excelente
+col,OCPYU4920,2016,40.0,False,Buena calidad
+col,OCPYU4920,2017,11.0,True,Excelente
+col,OCPYU4920,2018,120.0,False,Buena calidad
+col,OCPYU4920,2020,1.1,True,Excelente
+col,OCPYU4920,2022,240.0,False,Aceptable
+col,OCPYU4923,2012,1.1,True,Excelente
+col,OCPYU4923,2013,4.995,False,Buena calidad
+col,OCPYU4923,2014,40.0,False,Buena calidad
+col,OCPYU4923,2015,20.495,False,Buena calidad
+col,OCPYU4923,2016,190.0,False,Buena calidad
+col,OCPYU4923,2017,1200.495,False,Contaminada
+col,OCPYU4923,2018,11.0,True,Excelente
+col,OCPYU4923,2019,73.0,False,Buena calidad
+col,OCPYU4923,2020,1.1,True,Excelente
+col,OCPYU4925,2012,1.1,True,Excelente
+col,OCPYU4925,2013,11.0,True,Excelente
+col,OCPYU4925,2014,90.0,False,Buena calidad
+col,OCPYU4925,2015,11.0,True,Excelente
+col,OCPYU4925,2016,11.0,True,Excelente
+col,OCPYU4925,2017,11.0,True,Excelente
+col,OCPYU4925,2018,11.0,True,Excelente
+col,OCPYU4925,2019,1.1,True,Excelente
+col,OCPYU4925,2020,1.1,True,Excelente
+col,OCPYU4926,2012,1.1,True,Excelente
+col,OCPYU4926,2013,11.0,True,Excelente
+col,OCPYU4926,2014,31.0,False,Buena calidad
+col,OCPYU4926,2015,10.0,False,Buena calidad
+col,OCPYU4926,2016,11.0,True,Excelente
+col,OCPYU4926,2017,5794.0,False,Contaminada
+col,OCPYU4926,2018,42.495,False,Buena calidad
+col,OCPYU4926,2020,1.1,True,Excelente
+col,OCPYU4926,2021,11.0,True,Excelente
+col,OCPYU4926,2022,11.0,True,Excelente
+col,OCPYU4929,2012,1.1,True,Excelente
+col,OCPYU4929,2013,11.0,True,Excelente
+col,OCPYU4929,2014,7.0,False,Buena calidad
+col,OCPYU4929,2015,11.0,True,Excelente
+col,OCPYU4929,2016,11.0,True,Excelente
+col,OCPYU4929,2017,11.0,True,Excelente
+col,OCPYU4929,2018,11.0,True,Excelente
+col,OCPYU4929,2019,20.0,False,Buena calidad
+col,OCPYU4929,2020,1.1,True,Excelente
+col,OCPYU4929,2022,21.775,False,Buena calidad
+col,OCPYU4930,2012,15.0,False,Buena calidad
+col,OCPYU4930,2013,11.0,True,Excelente
+col,OCPYU4930,2014,1.1,True,Excelente
+col,OCPYU4930,2015,11.0,True,Excelente
+col,OCPYU4930,2016,35.495,False,Buena calidad
+col,OCPYU4930,2017,75.495,False,Buena calidad
+col,OCPYU4930,2018,11.0,True,Excelente
+col,OCPYU4930,2019,1.1,True,Excelente
+col,OCPYU4930,2020,1.1,True,Excelente
+col,OCPYU4931,2012,1.1,True,Excelente
+col,OCPYU4931,2013,11.0,True,Excelente
+col,OCPYU4931,2014,1.1,True,Excelente
+col,OCPYU4931,2015,11.0,True,Excelente
+col,OCPYU4931,2016,11.0,True,Excelente
+col,OCPYU4931,2017,11.0,True,Excelente
+col,OCPYU4931,2018,11.0,True,Excelente
+col,OCPYU4931,2019,259.0,False,Aceptable
+col,OCPYU4931,2020,1.1,True,Excelente
+col,OCPYU4932,2012,9.0,False,Buena calidad
+col,OCPYU4932,2013,12.0,False,Buena calidad
+col,OCPYU4932,2014,165.0,False,Buena calidad
+col,OCPYU4932,2015,11.0,True,Excelente
+col,OCPYU4932,2016,65.0,False,Buena calidad
+col,OCPYU4932,2017,2345.0,False,Contaminada
+col,OCPYU4932,2018,11.0,True,Excelente
+col,OCPYU4932,2019,3076.0,False,Contaminada
+col,OCPYU4932,2020,1.1,True,Excelente
+col,OCPYU4933M1,2018,90.0,False,Buena calidad
+col,OCPYU4933M1,2019,5172.0,False,Contaminada
+col,OCPYU4933M1,2020,90.0,False,Buena calidad
+col,OCPYU4933M1,2022,1100.0,False,Contaminada
+col,OCPYU4934,2012,4.0,False,Buena calidad
+col,OCPYU4934,2013,11.0,True,Excelente
+col,OCPYU4934,2014,15.0,False,Buena calidad
+col,OCPYU4934,2016,11.0,True,Excelente
+col,OCPYU4934,2017,11.0,True,Excelente
+col,OCPYU4934,2018,11.0,True,Excelente
+col,OCPYU4934,2019,97.0,False,Buena calidad
+col,OCPYU4934,2020,1.1,True,Excelente
+col,OCPYU4943,2012,31.0,False,Buena calidad
+col,OCPYU4943,2013,11.0,True,Excelente
+col,OCPYU4943,2014,1936.0,False,Contaminada
+col,OCPYU4943,2015,11.0,True,Excelente
+col,OCPYU4943,2016,11.0,True,Excelente
+col,OCPYU4943,2017,10.0,False,Buena calidad
+col,OCPYU4943,2018,1454.995,False,Contaminada
+col,OCPYU4943,2020,1.1,True,Excelente
+col,OCPYU4943,2022,11.0,True,Excelente
+col,OCPYU4944,2012,1658.0,False,Contaminada
+col,OCPYU4944,2013,144.0,False,Buena calidad
+col,OCPYU4944,2014,5493.0,False,Contaminada
+col,OCPYU4944,2015,11.0,True,Excelente
+col,OCPYU4944,2016,11.0,True,Excelente
+col,OCPYU4944,2017,11.0,True,Excelente
+col,OCPYU4944,2018,11.0,True,Excelente
+col,OCPYU4944,2020,1.1,True,Excelente
+col,OCPYU4944,2021,11.0,True,Excelente
+col,OCPYU4944,2022,4.0,False,Buena calidad
+col,OCPYU4945,2012,1.1,True,Excelente
+col,OCPYU4945,2013,11.0,True,Excelente
+col,OCPYU4945,2014,23.0,False,Buena calidad
+col,OCPYU4945,2015,11.0,True,Excelente
+col,OCPYU4945,2016,230.0,False,Aceptable
+col,OCPYU4945,2017,40.0,False,Buena calidad
+col,OCPYU4945,2018,40.0,False,Buena calidad
+col,OCPYU4945,2020,40.0,False,Buena calidad
+col,OCPYU4945,2021,11.0,True,Excelente
+col,OCPYU4945,2022,93.0,False,Buena calidad
+col,OCPYU4946,2012,1.1,True,Excelente
+col,OCPYU4946,2013,9.0,False,Buena calidad
+col,OCPYU4946,2014,43.0,False,Buena calidad
+col,OCPYU4946,2015,11.0,True,Excelente
+col,OCPYU4946,2016,11.0,True,Excelente
+col,OCPYU4946,2017,40.0,False,Buena calidad
+col,OCPYU4946,2018,11.0,True,Excelente
+col,OCPYU4946,2020,40.0,False,Buena calidad
+col,OCPYU4946,2022,1023.275,False,Contaminada
+col,OCPYU4947,2012,1.1,True,Excelente
+col,OCPYU4947,2013,66.5,False,Buena calidad
+col,OCPYU4947,2014,1.1,True,Excelente
+col,OCPYU4947,2015,11.0,True,Excelente
+col,OCPYU4947,2016,11.0,True,Excelente
+col,OCPYU4947,2017,11.0,True,Excelente
+col,OCPYU4947,2018,11.0,True,Excelente
+col,OCPYU4947,2019,1.1,True,Excelente
+col,OCPYU4947,2020,1.1,True,Excelente
+col,OCPYU4948W1,2012,460.0,False,Aceptable
+col,OCPYU4948W1,2013,120.495,False,Buena calidad
+col,OCPYU4948W1,2014,165.0,False,Buena calidad
+col,OCPYU4948W1,2015,2765.0,False,Contaminada
+col,OCPYU4948W1,2016,580.0,False,Aceptable
+col,OCPYU4948W1,2017,12750.0,False,Fuertemente contaminada
+col,OCPYU4948W1,2018,230.0,False,Aceptable
+col,OCPYU4948W1,2020,1.1,True,Excelente
+col,OCPYU4950W1,2012,11.0,True,Excelente
+col,OCPYU4950W1,2013,1200.495,False,Contaminada
+col,OCPYU4950W1,2014,45.495,False,Buena calidad
+col,OCPYU4950W1,2015,95.0,False,Buena calidad
+col,OCPYU4950W1,2016,20.495,False,Buena calidad
+col,OCPYU4950W1,2017,230.0,False,Aceptable
+col,OCPYU4951,2012,1.1,True,Excelente
+col,OCPYU4951,2013,9.0,False,Buena calidad
+col,OCPYU4951,2014,1.1,True,Excelente
+col,OCPYU4951,2015,11.0,True,Excelente
+col,OCPYU4951,2016,11.0,True,Excelente
+col,OCPYU4951,2017,11.0,True,Excelente
+col,OCPYU4951,2018,11.0,True,Excelente
+col,OCPYU4951,2020,40.0,False,Buena calidad
+col,OCPYU4951,2021,11.0,True,Excelente
+col,OCPYU4951,2022,11.0,True,Excelente
+col,OCPYU4952W1,2012,1100.0,False,Contaminada
+col,OCPYU4952W1,2013,124.5,False,Buena calidad
+col,OCPYU4952W1,2014,5511.5,False,Contaminada
+col,OCPYU4952W1,2015,1275.0,False,Contaminada
+col,OCPYU4952W1,2016,930.0,False,Aceptable
+col,OCPYU4952W1,2017,12140.0,False,Fuertemente contaminada
+col,OCPYU4952W1,2018,2400.0,False,Contaminada
+col,OCPYU4952W1,2020,1.1,True,Excelente
+col,OCPYU4953W1,2012,43.0,False,Buena calidad
+col,OCPYU4953W1,2013,112.5,False,Buena calidad
+col,OCPYU4953W1,2014,46.995,False,Buena calidad
+col,OCPYU4953W1,2015,45.495,False,Buena calidad
+col,OCPYU4953W1,2016,45.495,False,Buena calidad
+col,OCPYU4953W1,2017,420.0,False,Aceptable
+col,OCPYU4953W1,2018,70.0,False,Buena calidad
+col,OCPYU4953W1,2019,24196.0,False,Fuertemente contaminada
+col,OCPYU4953W1,2020,1.1,True,Excelente
+col,OCPYU4953W1,2022,63.0,False,Buena calidad
+col,OCPYU4954,2013,2.495,False,Buena calidad
+col,OCPYU4954,2014,40.0,False,Buena calidad
+col,OCPYU4954,2015,11.0,True,Excelente
+col,OCPYU4954,2016,11.0,True,Excelente
+col,OCPYU4954,2017,11.0,True,Excelente
+col,OCPYU4954,2018,11.0,True,Excelente
+col,OCPYU4954,2019,1.1,True,Excelente
+col,OCPYU4954,2020,1.1,True,Excelente
+col,OCPYU4955,2012,8.0,False,Buena calidad
+col,OCPYU4955,2013,9.0,False,Buena calidad
+col,OCPYU4955,2014,1.1,True,Excelente
+col,OCPYU4955,2015,11.0,True,Excelente
+col,OCPYU4955,2016,11.0,True,Excelente
+col,OCPYU4955,2017,11.0,True,Excelente
+col,OCPYU4955,2018,11.0,True,Excelente
+col,OCPYU4955,2019,1.1,True,Excelente
+col,OCPYU4955,2020,1.1,True,Excelente
+col,OCPYU4955,2021,11.0,True,Excelente
+col,OCPYU4955,2022,9.0,False,Buena calidad
+col,OCPYU4956,2012,1.1,True,Excelente
+col,OCPYU4956,2013,11.0,True,Excelente
+col,OCPYU4956,2014,1.1,True,Excelente
+col,OCPYU4956,2015,11.0,True,Excelente
+col,OCPYU4956,2016,11.0,True,Excelente
+col,OCPYU4956,2017,11.0,True,Excelente
+col,OCPYU4956,2018,11.0,True,Excelente
+col,OCPYU4956,2019,1.1,True,Excelente
+col,OCPYU4956,2020,1.1,True,Excelente
+col,OCPYU4956,2021,11.0,True,Excelente
+col,OCPYU4956,2022,11.0,True,Excelente
+col,OCPYU4959,2012,1.1,True,Excelente
+col,OCPYU4959,2013,11.0,True,Excelente
+col,OCPYU4959,2014,1.1,True,Excelente
+col,OCPYU4959,2015,11.0,True,Excelente
+col,OCPYU4959,2016,11.0,True,Excelente
+col,OCPYU4959,2017,580.0,False,Aceptable
+col,OCPYU4959,2018,11.0,True,Excelente
+col,OCPYU4959,2019,789.0,False,Aceptable
+col,OCPYU4960,2012,1.1,True,Excelente
+col,OCPYU4960,2013,11.0,True,Excelente
+col,OCPYU4960,2014,230.0,False,Aceptable
+col,OCPYU4960,2015,11.0,True,Excelente
+col,OCPYU4960,2016,11.0,True,Excelente
+col,OCPYU4960,2017,11.0,True,Excelente
+col,OCPYU4960,2018,11.0,True,Excelente
+col,OCPYU4960,2019,1.1,True,Excelente
+col,OCPYU4960,2020,1.1,True,Excelente
+col,OCPYU4961,2012,1.1,True,Excelente
+col,OCPYU4961,2013,11.0,True,Excelente
+col,OCPYU4961,2014,230.0,False,Aceptable
+col,OCPYU4961,2015,1500.0,False,Contaminada
+col,OCPYU4961,2016,11.0,True,Excelente
+col,OCPYU4961,2017,930.0,False,Aceptable
+col,OCPYU4961,2018,40.0,False,Buena calidad
+col,OCPYU4961,2019,4611.0,False,Contaminada
+col,OCPYU4961,2020,1.1,True,Excelente
+col,OCPYU4962,2012,9.0,False,Buena calidad
+col,OCPYU4962,2013,4.995,False,Buena calidad
+col,OCPYU4962,2014,116.5,False,Buena calidad
+col,OCPYU4962,2015,11.0,True,Excelente
+col,OCPYU4962,2016,215.495,False,Aceptable
+col,OCPYU4962,2017,65.0,False,Buena calidad
+col,OCPYU4962,2018,11.0,True,Excelente
+col,OCPYU4962,2019,41.0,False,Buena calidad
+col,OCPYU4962,2020,1.1,True,Excelente
+col,OCPYU4963,2012,1.1,True,Excelente
+col,OCPYU4963,2013,11.0,True,Excelente
+col,OCPYU4963,2014,1.1,True,Excelente
+col,OCPYU4963,2015,11.0,True,Excelente
+col,OCPYU4963,2016,11.0,True,Excelente
+col,OCPYU4963,2017,11.0,True,Excelente
+col,OCPYU4963,2018,11.0,True,Excelente
+col,OCPYU4963,2019,1.1,True,Excelente
+col,OCPYU4963,2020,1.1,True,Excelente
+col,OCPYU4963,2021,11.0,True,Excelente
+col,OCPYU4963,2022,43.0,False,Buena calidad
+col,OCPYU4964,2012,1.1,True,Excelente
+col,OCPYU4964,2013,11.0,True,Excelente
+col,OCPYU4964,2014,40.0,False,Buena calidad
+col,OCPYU4964,2015,11.0,True,Excelente
+col,OCPYU4964,2016,11.0,True,Excelente
+col,OCPYU4964,2017,11.0,True,Excelente
+col,OCPYU4964,2018,11.0,True,Excelente
+col,OCPYU4964,2019,1.1,True,Excelente
+col,OCPYU4964,2020,1.1,True,Excelente
+col,OCPYU4965M1,2012,11.0,True,Excelente
+col,OCPYU4965M1,2013,11.0,True,Excelente
+col,OCPYU4965M1,2014,10.0,False,Buena calidad
+col,OCPYU4965M1,2016,10.0,False,Buena calidad
+col,OCPYU4965M1,2017,10.0,False,Buena calidad
+col,OCPYU4965M1,2018,11.0,True,Excelente
+col,OCPYU4966,2012,1.1,True,Excelente
+col,OCPYU4966,2013,11.0,True,Excelente
+col,OCPYU4966,2014,1.1,True,Excelente
+col,OCPYU4966,2015,11.0,True,Excelente
+col,OCPYU4966,2016,11.0,True,Excelente
+col,OCPYU4966,2017,11.0,True,Excelente
+col,OCPYU4966,2018,11.0,True,Excelente
+col,OCPYU4966,2019,298.0,False,Aceptable
+col,OCPYU4966,2020,1.1,True,Excelente
+col,OCPYU4966,2022,9.0,False,Buena calidad
+col,OCPYU4973,2012,23.0,False,Buena calidad
+col,OCPYU4973,2013,9.0,False,Buena calidad
+col,OCPYU4973,2014,1.1,True,Excelente
+col,OCPYU4973,2015,11.0,True,Excelente
+col,OCPYU4973,2016,11.0,True,Excelente
+col,OCPYU4973,2017,11.0,True,Excelente
+col,OCPYU4973,2018,20.495,False,Buena calidad
+col,OCPYU4973,2020,1.1,True,Excelente
+col,OCPYU4973,2021,11.0,True,Excelente
+col,OCPYU4973,2022,9.0,False,Buena calidad
+col,OCPYU5381,2016,1.1,True,Excelente
+col,OCPYU5381,2017,11.0,True,Excelente
+col,OCPYU5381,2018,11.0,True,Excelente
+col,OCPYU5381,2020,1.1,True,Excelente
+col,OCPYU5381,2022,11.0,True,Excelente
+col,OCPYU5382,2016,1.1,True,Excelente
+col,OCPYU5382,2017,24000.0,False,Fuertemente contaminada
+col,OCPYU5382,2018,280.0,False,Aceptable
+col,OCPYU5382,2019,52.0,False,Buena calidad
+col,OCPYU5382,2020,1.1,True,Excelente
+col,OCPYU5382,2022,15.0,False,Buena calidad
+col,OCPYU5633,2019,1.1,True,Excelente
+col,OCPYU5633,2020,1.1,True,Excelente
+col,OCPYU6384,2019,40.0,False,Buena calidad
+col,OCPYU6384,2020,1.1,True,Excelente
+col,OCPYU6385,2019,1.1,True,Excelente
+col,OCPYU6385,2020,1.1,True,Excelente
+col,OCPYU6386,2019,1.1,True,Excelente
+col,OCPYU6386,2020,1.1,True,Excelente
+col,OCPYU6386,2022,11.0,True,Excelente
+col,OCPYU6387,2019,1.1,True,Excelente
+col,OCPYU6387,2020,1.1,True,Excelente
+col,OCPYU6387,2022,11.0,True,Excelente
+col,OCPYU6388,2019,1.1,True,Excelente
+col,OCPYU6388,2020,1.1,True,Excelente
+col,OCPYU6389,2019,1.1,True,Excelente
+col,OCPYU6389,2020,1.1,True,Excelente
+col,OCPYU6389,2022,23.0,False,Buena calidad
+col,OCPYU6390,2019,1.1,True,Excelente
+col,OCPYU6390,2020,1.1,True,Excelente
+col,OCPYU6390,2021,11.0,True,Excelente
+col,OCPYU6390,2022,11.0,True,Excelente
+col,OCPYU6391,2019,1.1,True,Excelente
+col,OCPYU6391,2020,1.1,True,Excelente
+col,OCPYU6392,2019,4600.0,False,Contaminada
+col,OCPYU6392,2020,1.1,True,Excelente
+col,OCPYU6392,2022,150.0,False,Buena calidad
+col,OCPYU6393,2019,1.1,True,Excelente
+col,OCPYU6393,2020,1.1,True,Excelente
+col,OCPYU6394,2019,1.1,True,Excelente
+col,OCPYU6394,2020,1.1,True,Excelente
+col,OCPYU6394,2022,43.0,False,Buena calidad
+col,OCPYU6395,2019,1.1,True,Excelente
+col,OCPYU6395,2020,1.1,True,Excelente
+col,OCPYU6396,2019,1.1,True,Excelente
+col,OCPYU6396,2020,1.1,True,Excelente
+col,OCPYU6396,2022,11.0,True,Excelente
+col,OCPYU6397,2019,1.1,True,Excelente
+col,OCPYU6397,2020,1.1,True,Excelente
+col,OCPYU6397,2022,11.0,True,Excelente
+col,OCPYU6398,2019,1.1,True,Excelente
+col,OCPYU6398,2020,1.1,True,Excelente
+col,OCPYU6399,2019,1.1,True,Excelente
+col,OCPYU6399,2020,1.1,True,Excelente
+col,OCPYU6400,2019,1.1,True,Excelente
+col,OCPYU6400,2020,1.1,True,Excelente
+col,OCPYU6400,2022,11.0,True,Excelente
+col,OCPYU6401,2019,1.1,True,Excelente
+col,OCPYU6401,2020,1.1,True,Excelente
+col,OCPYU6401,2022,11.0,True,Excelente
+col,OCPYU6402,2019,1.1,True,Excelente
+col,OCPYU6402,2020,1.1,True,Excelente
+col,OCPYU6402,2022,2400.0,False,Contaminada
+col,OCPYU6403,2019,1.1,True,Excelente
+col,OCPYU6403,2020,1.1,True,Excelente
+col,OCPYU6404,2019,1.1,True,Excelente
+col,OCPYU6404,2020,1.1,True,Excelente
+col,OCPYU6405,2019,1.1,True,Excelente
+col,OCPYU6405,2020,1.1,True,Excelente
+col,OCPYU6405,2021,4.0,False,Buena calidad
+col,OCPYU6405,2022,4.0,False,Buena calidad
+col,OCPYU6406,2019,1.1,True,Excelente
+col,OCPYU6406,2020,1.1,True,Excelente
+col,OCPYU6406,2022,4.0,False,Buena calidad
+col,OCPYU6407,2019,1.1,True,Excelente
+col,OCPYU6407,2020,1.1,True,Excelente
+col,OCPYU6407,2022,43.0,False,Buena calidad
+col,OCPYU6408,2019,1.1,True,Excelente
+col,OCPYU6408,2020,1.1,True,Excelente
+col,OCPYU6408,2022,460.0,False,Aceptable
+col,OCPYU6409,2019,1.1,True,Excelente
+col,OCPYU6409,2020,1.1,True,Excelente
+col,OCPYU6409,2022,4.0,False,Buena calidad
+col,OCPYU6410,2019,1.1,True,Excelente
+col,OCPYU6410,2020,1.1,True,Excelente
+col,OCPYU6411,2019,1.1,True,Excelente
+col,OCPYU6411,2020,1.1,True,Excelente
+col,OCPYU6412,2019,1.1,True,Excelente
+col,OCPYU6412,2020,1.1,True,Excelente
+col,OCPYU6413,2019,1.1,True,Excelente
+col,OCPYU6413,2020,1.1,True,Excelente
+col,OCPYU6413,2022,11.0,True,Excelente
+col,OCPYU6414,2019,1.1,True,Excelente
+col,OCPYU6414,2020,1.1,True,Excelente
+col,OCPYU6414,2022,11.0,True,Excelente
+col,OCPYU6415,2019,1.1,True,Excelente
+col,OCPYU6415,2020,1.1,True,Excelente
+col,OCPYU6415,2022,23.0,False,Buena calidad
+col,OCPYU6416,2019,1.1,True,Excelente
+col,OCPYU6416,2020,1.1,True,Excelente
+col,OCPYU6417,2019,1.1,True,Excelente
+col,OCPYU6417,2020,1.1,True,Excelente
+col,OCPYU6418,2019,40.0,False,Buena calidad
+col,OCPYU6418,2020,1.1,True,Excelente
+col,OCPYU6418,2022,120.275,False,Buena calidad
+col,OCPYU6419,2019,1.1,True,Excelente
+col,OCPYU6419,2020,1.1,True,Excelente
+col,OCPYU6420,2019,1.1,True,Excelente
+col,OCPYU6420,2020,1.1,True,Excelente
+col,OCPYU6420,2022,11.0,True,Excelente
+col,OCPYU6421,2019,1.1,True,Excelente
+col,OCPYU6421,2020,1.1,True,Excelente
+col,OCPYU6421,2022,4.0,False,Buena calidad
+col,OCPYU6424,2019,1.1,True,Excelente
+col,OCPYU6424,2020,1.1,True,Excelente
+col,OCPYU6425,2019,1.1,True,Excelente
+col,OCPYU6425,2020,1.1,True,Excelente
+col,OCPYU6426,2019,1.1,True,Excelente
+col,OCPYU6426,2020,1.1,True,Excelente
+col,OCPYU6426,2022,2400.0,False,Contaminada
+col,OCPYU6428,2019,1.1,True,Excelente
+col,OCPYU6428,2020,1.1,True,Excelente
+col,OCPYU6429,2019,1.1,True,Excelente
+col,OCPYU6429,2020,1.1,True,Excelente
+col,OCPYU6430,2019,1.1,True,Excelente
+col,OCPYU6430,2020,1.1,True,Excelente
+col,OCPYU6431,2019,1.1,True,Excelente
+col,OCPYU6431,2020,1.1,True,Excelente
+col,OCPYU6431,2022,23.0,False,Buena calidad
+col,OCPYU6433,2019,1.1,True,Excelente
+col,OCPYU6433,2020,1.1,True,Excelente
+nit,OCPYU4890,2012,4.17,False,Potable - Excelente
+nit,OCPYU4890,2013,4.1347,False,Potable - Excelente
+nit,OCPYU4890,2017,3.9053,False,Potable - Excelente
+nit,OCPYU4890,2018,2.8106725,False,Potable - Excelente
+nit,OCPYU4890,2021,6.8132,False,Potable - Buena calidad
+nit,OCPYU4890,2022,4.208,False,Potable - Excelente
+nit,OCPYU4917,2013,0.9962,False,Potable - Excelente
+nit,OCPYU4917,2014,1.144,False,Potable - Excelente
+nit,OCPYU4917,2015,0.9609,False,Potable - Excelente
+nit,OCPYU4918W1,2013,0.0547,False,Potable - Excelente
+nit,OCPYU4918W1,2014,0.084,False,Potable - Excelente
+nit,OCPYU4918W1,2015,0.041927,False,Potable - Excelente
+nit,OCPYU4918W1,2016,0.02055,False,Potable - Excelente
+nit,OCPYU4918W1,2017,0.03206,False,Potable - Excelente
+nit,OCPYU4918W1,2018,0.9351,False,Potable - Excelente
+nit,OCPYU4918W1,2020,3.138,False,Potable - Excelente
+nit,OCPYU4919W1,2013,0.032,False,Potable - Excelente
+nit,OCPYU4919W1,2014,0.231,False,Potable - Excelente
+nit,OCPYU4919W1,2015,0.1227,False,Potable - Excelente
+nit,OCPYU4919W1,2016,0.071598,False,Potable - Excelente
+nit,OCPYU4919W1,2017,0.02695,False,Potable - Excelente
+nit,OCPYU4919W1,2018,0.146747,False,Potable - Excelente
+nit,OCPYU4919W1,2020,5.4062,False,Potable - Buena calidad
+nit,OCPYU4919W1,2022,0.137,False,Potable - Excelente
+nit,OCPYU4920,2012,0.02,True,Potable - Excelente
+nit,OCPYU4920,2013,0.8002,False,Potable - Excelente
+nit,OCPYU4920,2014,6.701,False,Potable - Buena calidad
+nit,OCPYU4920,2015,4.5119,False,Potable - Excelente
+nit,OCPYU4920,2016,4.53,False,Potable - Excelente
+nit,OCPYU4920,2017,5.4265,False,Potable - Buena calidad
+nit,OCPYU4920,2018,4.9072,False,Potable - Excelente
+nit,OCPYU4920,2020,5.022,False,Potable - Buena calidad
+nit,OCPYU4923,2012,6.6626,False,Potable - Buena calidad
+nit,OCPYU4923,2013,3.6407,False,Potable - Excelente
+nit,OCPYU4923,2014,4.1185,False,Potable - Excelente
+nit,OCPYU4923,2015,2.00515,False,Potable - Excelente
+nit,OCPYU4923,2016,3.3175,False,Potable - Excelente
+nit,OCPYU4923,2017,3.2279,False,Potable - Excelente
+nit,OCPYU4923,2018,1.7489,False,Potable - Excelente
+nit,OCPYU4923,2019,6.311528,False,Potable - Buena calidad
+nit,OCPYU4923,2020,3.7105,False,Potable - Excelente
+nit,OCPYU4925,2012,3.6126,False,Potable - Excelente
+nit,OCPYU4925,2013,4.3297,False,Potable - Excelente
+nit,OCPYU4925,2014,4.892,False,Potable - Excelente
+nit,OCPYU4925,2015,4.2889,False,Potable - Excelente
+nit,OCPYU4925,2016,3.9616,False,Potable - Excelente
+nit,OCPYU4925,2017,4.7348,False,Potable - Excelente
+nit,OCPYU4925,2018,2.16465,False,Potable - Excelente
+nit,OCPYU4925,2019,4.043916,False,Potable - Excelente
+nit,OCPYU4925,2020,1.0689,False,Potable - Excelente
+nit,OCPYU4926,2012,3.848,False,Potable - Excelente
+nit,OCPYU4926,2013,4.8136,False,Potable - Excelente
+nit,OCPYU4926,2014,4.536,False,Potable - Excelente
+nit,OCPYU4926,2015,3.9611,False,Potable - Excelente
+nit,OCPYU4926,2016,3.259604,False,Potable - Excelente
+nit,OCPYU4926,2017,3.75694,False,Potable - Excelente
+nit,OCPYU4926,2018,5.4909035,False,Potable - Buena calidad
+nit,OCPYU4926,2020,0.2331,False,Potable - Excelente
+nit,OCPYU4926,2021,10.8438,False,Potable - Buena calidad
+nit,OCPYU4926,2022,5.67,False,Potable - Buena calidad
+nit,OCPYU4929,2012,4.0718,False,Potable - Excelente
+nit,OCPYU4929,2013,4.1152,False,Potable - Excelente
+nit,OCPYU4929,2014,4.834,False,Potable - Excelente
+nit,OCPYU4929,2015,2.4652,False,Potable - Excelente
+nit,OCPYU4929,2016,2.689,False,Potable - Excelente
+nit,OCPYU4929,2017,3.3553,False,Potable - Excelente
+nit,OCPYU4929,2018,2.20075,False,Potable - Excelente
+nit,OCPYU4929,2019,3.554148,False,Potable - Excelente
+nit,OCPYU4929,2020,0.1082,False,Potable - Excelente
+nit,OCPYU4929,2022,5.604,False,Potable - Buena calidad
+nit,OCPYU4930,2012,7.4602,False,Potable - Buena calidad
+nit,OCPYU4930,2013,7.305,False,Potable - Buena calidad
+nit,OCPYU4930,2014,6.2455,False,Potable - Buena calidad
+nit,OCPYU4930,2015,3.32535,False,Potable - Excelente
+nit,OCPYU4930,2016,6.4164,False,Potable - Buena calidad
+nit,OCPYU4930,2017,6.5407,False,Potable - Buena calidad
+nit,OCPYU4930,2018,4.731,False,Potable - Excelente
+nit,OCPYU4930,2019,7.799428,False,Potable - Buena calidad
+nit,OCPYU4930,2020,3.9073,False,Potable - Excelente
+nit,OCPYU4931,2012,5.403,False,Potable - Buena calidad
+nit,OCPYU4931,2013,0.2637,False,Potable - Excelente
+nit,OCPYU4931,2014,6.058,False,Potable - Buena calidad
+nit,OCPYU4931,2015,0.5878,False,Potable - Excelente
+nit,OCPYU4931,2016,1.1179,False,Potable - Excelente
+nit,OCPYU4931,2017,3.9466,False,Potable - Excelente
+nit,OCPYU4931,2018,2.6294,False,Potable - Excelente
+nit,OCPYU4931,2019,4.841747,False,Potable - Excelente
+nit,OCPYU4931,2020,0.1064,False,Potable - Excelente
+nit,OCPYU4932,2012,5.2568,False,Potable - Buena calidad
+nit,OCPYU4932,2013,5.21755,False,Potable - Buena calidad
+nit,OCPYU4932,2014,4.5335,False,Potable - Excelente
+nit,OCPYU4932,2015,1.9381,False,Potable - Excelente
+nit,OCPYU4932,2016,3.91305,False,Potable - Excelente
+nit,OCPYU4932,2017,4.6688,False,Potable - Excelente
+nit,OCPYU4932,2018,3.8555,False,Potable - Excelente
+nit,OCPYU4932,2019,4.6123,False,Potable - Excelente
+nit,OCPYU4932,2020,4.4302,False,Potable - Excelente
+nit,OCPYU4933M1,2018,4.1663,False,Potable - Excelente
+nit,OCPYU4933M1,2019,11.33945,False,No apta como FAAP
+nit,OCPYU4933M1,2020,0.1149,False,Potable - Excelente
+nit,OCPYU4933M1,2022,4.561,False,Potable - Excelente
+nit,OCPYU4934,2012,3.7687,False,Potable - Excelente
+nit,OCPYU4934,2013,3.4044,False,Potable - Excelente
+nit,OCPYU4934,2014,3.863,False,Potable - Excelente
+nit,OCPYU4934,2016,3.8298,False,Potable - Excelente
+nit,OCPYU4934,2017,3.5484,False,Potable - Excelente
+nit,OCPYU4934,2018,4.4091,False,Potable - Excelente
+nit,OCPYU4934,2019,6.140831,False,Potable - Buena calidad
+nit,OCPYU4934,2020,0.0661,False,Potable - Excelente
+nit,OCPYU4943,2012,5.1668,False,Potable - Buena calidad
+nit,OCPYU4943,2013,6.1809,False,Potable - Buena calidad
+nit,OCPYU4943,2014,4.436,False,Potable - Excelente
+nit,OCPYU4943,2015,3.561408,False,Potable - Excelente
+nit,OCPYU4943,2016,3.063249,False,Potable - Excelente
+nit,OCPYU4943,2017,5.21606,False,Potable - Buena calidad
+nit,OCPYU4943,2018,4.5522225,False,Potable - Excelente
+nit,OCPYU4943,2020,4.1904,False,Potable - Excelente
+nit,OCPYU4944,2012,8.079,False,Potable - Buena calidad
+nit,OCPYU4944,2013,6.6766,False,Potable - Buena calidad
+nit,OCPYU4944,2014,5.393,False,Potable - Buena calidad
+nit,OCPYU4944,2015,4.867827,False,Potable - Excelente
+nit,OCPYU4944,2016,4.273949,False,Potable - Excelente
+nit,OCPYU4944,2017,9.24652,False,Potable - Buena calidad
+nit,OCPYU4944,2018,7.873336,False,Potable - Buena calidad
+nit,OCPYU4944,2020,4.6907,False,Potable - Excelente
+nit,OCPYU4944,2022,39.628,False,No apta como FAAP
+nit,OCPYU4945,2012,0.02,True,Potable - Excelente
+nit,OCPYU4945,2013,0.0876,False,Potable - Excelente
+nit,OCPYU4945,2015,4.944,False,Potable - Excelente
+nit,OCPYU4945,2016,6.8713,False,Potable - Buena calidad
+nit,OCPYU4945,2017,9.6568,False,Potable - Buena calidad
+nit,OCPYU4945,2018,6.5671,False,Potable - Buena calidad
+nit,OCPYU4945,2020,8.5042,False,Potable - Buena calidad
+nit,OCPYU4945,2021,0.3696,False,Potable - Excelente
+nit,OCPYU4945,2022,34.983,False,No apta como FAAP
+nit,OCPYU4946,2012,0.4141,False,Potable - Excelente
+nit,OCPYU4946,2013,0.0778,False,Potable - Excelente
+nit,OCPYU4946,2014,9.36,False,Potable - Buena calidad
+nit,OCPYU4946,2015,9.1732,False,Potable - Buena calidad
+nit,OCPYU4946,2016,7.6784,False,Potable - Buena calidad
+nit,OCPYU4946,2017,8.8619,False,Potable - Buena calidad
+nit,OCPYU4946,2018,7.7009,False,Potable - Buena calidad
+nit,OCPYU4946,2020,6.7795,False,Potable - Buena calidad
+nit,OCPYU4946,2022,8.282,False,Potable - Buena calidad
+nit,OCPYU4947,2012,3.0549,False,Potable - Excelente
+nit,OCPYU4947,2013,1.7979,False,Potable - Excelente
+nit,OCPYU4947,2014,3.59,False,Potable - Excelente
+nit,OCPYU4947,2015,1.0238,False,Potable - Excelente
+nit,OCPYU4947,2016,1.0537,False,Potable - Excelente
+nit,OCPYU4947,2017,4.0931,False,Potable - Excelente
+nit,OCPYU4947,2018,3.137,False,Potable - Excelente
+nit,OCPYU4947,2019,1.22082,False,Potable - Excelente
+nit,OCPYU4947,2020,2.0849,False,Potable - Excelente
+nit,OCPYU4948W1,2012,3.7285,False,Potable - Excelente
+nit,OCPYU4948W1,2013,3.6243,False,Potable - Excelente
+nit,OCPYU4948W1,2014,3.5365,False,Potable - Excelente
+nit,OCPYU4948W1,2015,2.2462,False,Potable - Excelente
+nit,OCPYU4948W1,2016,3.05645,False,Potable - Excelente
+nit,OCPYU4948W1,2017,3.76905,False,Potable - Excelente
+nit,OCPYU4948W1,2018,2.7982,False,Potable - Excelente
+nit,OCPYU4948W1,2020,2.769,False,Potable - Excelente
+nit,OCPYU4950W1,2012,0.7096,False,Potable - Excelente
+nit,OCPYU4950W1,2013,1.1579,False,Potable - Excelente
+nit,OCPYU4950W1,2014,0.02,True,Potable - Excelente
+nit,OCPYU4950W1,2015,1.425,False,Potable - Excelente
+nit,OCPYU4950W1,2016,0.02,True,Potable - Excelente
+nit,OCPYU4950W1,2017,0.4522,False,Potable - Excelente
+nit,OCPYU4951,2012,0.02,True,Potable - Excelente
+nit,OCPYU4951,2013,6.0306,False,Potable - Buena calidad
+nit,OCPYU4951,2014,7.227,False,Potable - Buena calidad
+nit,OCPYU4951,2015,5.4914,False,Potable - Buena calidad
+nit,OCPYU4951,2016,6.6871,False,Potable - Buena calidad
+nit,OCPYU4951,2017,5.9636,False,Potable - Buena calidad
+nit,OCPYU4951,2018,3.2945,False,Potable - Excelente
+nit,OCPYU4951,2020,4.6384,False,Potable - Excelente
+nit,OCPYU4951,2022,15.527,False,No apta como FAAP
+nit,OCPYU4952W1,2012,2.5697,False,Potable - Excelente
+nit,OCPYU4952W1,2013,3.6015,False,Potable - Excelente
+nit,OCPYU4952W1,2014,2.0195,False,Potable - Excelente
+nit,OCPYU4952W1,2015,1.05875,False,Potable - Excelente
+nit,OCPYU4952W1,2016,3.0973,False,Potable - Excelente
+nit,OCPYU4952W1,2017,3.4554,False,Potable - Excelente
+nit,OCPYU4952W1,2018,2.7997,False,Potable - Excelente
+nit,OCPYU4952W1,2020,3.0804,False,Potable - Excelente
+nit,OCPYU4953W1,2012,0.02,True,Potable - Excelente
+nit,OCPYU4953W1,2013,1.028,False,Potable - Excelente
+nit,OCPYU4953W1,2014,1.4905,False,Potable - Excelente
+nit,OCPYU4953W1,2015,0.66135,False,Potable - Excelente
+nit,OCPYU4953W1,2016,1.1204,False,Potable - Excelente
+nit,OCPYU4953W1,2017,1.05075,False,Potable - Excelente
+nit,OCPYU4953W1,2018,2.1499,False,Potable - Excelente
+nit,OCPYU4953W1,2019,0.90994,False,Potable - Excelente
+nit,OCPYU4953W1,2020,2.9106,False,Potable - Excelente
+nit,OCPYU4953W1,2022,0.899,False,Potable - Excelente
+nit,OCPYU4954,2013,1.86065,False,Potable - Excelente
+nit,OCPYU4954,2014,3.244,False,Potable - Excelente
+nit,OCPYU4954,2015,4.026,False,Potable - Excelente
+nit,OCPYU4954,2016,4.1951,False,Potable - Excelente
+nit,OCPYU4954,2017,4.3564,False,Potable - Excelente
+nit,OCPYU4954,2018,5.6791,False,Potable - Buena calidad
+nit,OCPYU4954,2019,3.608729,False,Potable - Excelente
+nit,OCPYU4954,2020,0.1858,False,Potable - Excelente
+nit,OCPYU4955,2012,5.534,False,Potable - Buena calidad
+nit,OCPYU4955,2013,4.6158,False,Potable - Excelente
+nit,OCPYU4955,2014,2.479,False,Potable - Excelente
+nit,OCPYU4955,2015,5.6338,False,Potable - Buena calidad
+nit,OCPYU4955,2016,7.6344,False,Potable - Buena calidad
+nit,OCPYU4955,2017,6.8416,False,Potable - Buena calidad
+nit,OCPYU4955,2018,7.0303,False,Potable - Buena calidad
+nit,OCPYU4955,2019,10.785118,False,Potable - Buena calidad
+nit,OCPYU4955,2020,0.1416,False,Potable - Excelente
+nit,OCPYU4955,2022,34.639,False,No apta como FAAP
+nit,OCPYU4956,2012,3.9427,False,Potable - Excelente
+nit,OCPYU4956,2013,4.281,False,Potable - Excelente
+nit,OCPYU4956,2014,3.913,False,Potable - Excelente
+nit,OCPYU4956,2015,4.7153,False,Potable - Excelente
+nit,OCPYU4956,2016,4.5913,False,Potable - Excelente
+nit,OCPYU4956,2017,5.1142,False,Potable - Buena calidad
+nit,OCPYU4956,2018,2.3693,False,Potable - Excelente
+nit,OCPYU4956,2019,4.399065,False,Potable - Excelente
+nit,OCPYU4956,2020,0.171,False,Potable - Excelente
+nit,OCPYU4956,2021,8.4177,False,Potable - Buena calidad
+nit,OCPYU4956,2022,9.235,False,Potable - Buena calidad
+nit,OCPYU4959,2012,0.8565,False,Potable - Excelente
+nit,OCPYU4959,2013,8.1906,False,Potable - Buena calidad
+nit,OCPYU4959,2014,7.05,False,Potable - Buena calidad
+nit,OCPYU4959,2015,3.40445,False,Potable - Excelente
+nit,OCPYU4959,2016,8.50505,False,Potable - Buena calidad
+nit,OCPYU4959,2017,8.2125,False,Potable - Buena calidad
+nit,OCPYU4959,2018,5.8737,False,Potable - Buena calidad
+nit,OCPYU4959,2019,8.807452,False,Potable - Buena calidad
+nit,OCPYU4960,2012,6.2058,False,Potable - Buena calidad
+nit,OCPYU4960,2013,5.9764,False,Potable - Buena calidad
+nit,OCPYU4960,2014,0.837,False,Potable - Excelente
+nit,OCPYU4960,2015,0.0316,False,Potable - Excelente
+nit,OCPYU4960,2016,3.9911,False,Potable - Excelente
+nit,OCPYU4960,2017,5.4987,False,Potable - Buena calidad
+nit,OCPYU4960,2018,1.6538,False,Potable - Excelente
+nit,OCPYU4960,2019,7.351514,False,Potable - Buena calidad
+nit,OCPYU4960,2020,2.6326,False,Potable - Excelente
+nit,OCPYU4961,2012,10.571,False,Potable - Buena calidad
+nit,OCPYU4961,2013,10.063,False,Potable - Buena calidad
+nit,OCPYU4961,2014,7.598,False,Potable - Buena calidad
+nit,OCPYU4961,2015,9.8117,False,Potable - Buena calidad
+nit,OCPYU4961,2016,8.7201,False,Potable - Buena calidad
+nit,OCPYU4961,2017,8.3819,False,Potable - Buena calidad
+nit,OCPYU4961,2018,6.62965,False,Potable - Buena calidad
+nit,OCPYU4961,2019,9.986902,False,Potable - Buena calidad
+nit,OCPYU4961,2020,5.0672,False,Potable - Buena calidad
+nit,OCPYU4962,2012,6.6411,False,Potable - Buena calidad
+nit,OCPYU4962,2013,11.2215,False,No apta como FAAP
+nit,OCPYU4962,2014,3.875,False,Potable - Excelente
+nit,OCPYU4962,2015,2.3708,False,Potable - Excelente
+nit,OCPYU4962,2016,9.1268,False,Potable - Buena calidad
+nit,OCPYU4962,2017,3.8707,False,Potable - Excelente
+nit,OCPYU4962,2018,5.8086,False,Potable - Buena calidad
+nit,OCPYU4962,2019,8.871284,False,Potable - Buena calidad
+nit,OCPYU4962,2020,4.2134,False,Potable - Excelente
+nit,OCPYU4963,2012,4.335,False,Potable - Excelente
+nit,OCPYU4963,2013,4.7615,False,Potable - Excelente
+nit,OCPYU4963,2014,3.274,False,Potable - Excelente
+nit,OCPYU4963,2015,5.0383,False,Potable - Buena calidad
+nit,OCPYU4963,2016,4.9782,False,Potable - Excelente
+nit,OCPYU4963,2017,5.8128,False,Potable - Buena calidad
+nit,OCPYU4963,2018,2.3274,False,Potable - Excelente
+nit,OCPYU4963,2019,4.740456,False,Potable - Excelente
+nit,OCPYU4963,2020,0.212,False,Potable - Excelente
+nit,OCPYU4963,2021,8.4366,False,Potable - Buena calidad
+nit,OCPYU4963,2022,9.465,False,Potable - Buena calidad
+nit,OCPYU4964,2012,3.9467,False,Potable - Excelente
+nit,OCPYU4964,2013,4.2399,False,Potable - Excelente
+nit,OCPYU4964,2014,3.319,False,Potable - Excelente
+nit,OCPYU4964,2015,3.8124,False,Potable - Excelente
+nit,OCPYU4964,2016,3.9525,False,Potable - Excelente
+nit,OCPYU4964,2017,4.9774,False,Potable - Excelente
+nit,OCPYU4964,2018,2.11785,False,Potable - Excelente
+nit,OCPYU4964,2019,4.080215,False,Potable - Excelente
+nit,OCPYU4964,2020,0.1041,False,Potable - Excelente
+nit,OCPYU4965M1,2012,4.1307,False,Potable - Excelente
+nit,OCPYU4965M1,2013,4.2827,False,Potable - Excelente
+nit,OCPYU4965M1,2014,4.18,False,Potable - Excelente
+nit,OCPYU4965M1,2016,3.205825,False,Potable - Excelente
+nit,OCPYU4965M1,2017,3.9388,False,Potable - Excelente
+nit,OCPYU4965M1,2018,3.5814,False,Potable - Excelente
+nit,OCPYU4966,2012,7.4634,False,Potable - Buena calidad
+nit,OCPYU4966,2013,0.2634,False,Potable - Excelente
+nit,OCPYU4966,2014,2.798,False,Potable - Excelente
+nit,OCPYU4966,2015,6.5329,False,Potable - Buena calidad
+nit,OCPYU4966,2016,5.2979,False,Potable - Buena calidad
+nit,OCPYU4966,2017,6.2572,False,Potable - Buena calidad
+nit,OCPYU4966,2018,6.08245,False,Potable - Buena calidad
+nit,OCPYU4966,2019,5.998894,False,Potable - Buena calidad
+nit,OCPYU4966,2020,0.1115,False,Potable - Excelente
+nit,OCPYU4973,2012,2.5087,False,Potable - Excelente
+nit,OCPYU4973,2013,0.02,True,Potable - Excelente
+nit,OCPYU4973,2014,2.558,False,Potable - Excelente
+nit,OCPYU4973,2015,0.2008,False,Potable - Excelente
+nit,OCPYU4973,2016,0.2112,False,Potable - Excelente
+nit,OCPYU4973,2017,2.005,False,Potable - Excelente
+nit,OCPYU4973,2018,1.3405,False,Potable - Excelente
+nit,OCPYU4973,2020,0.0571,False,Potable - Excelente
+nit,OCPYU4973,2022,5.272,False,Potable - Buena calidad
+nit,OCPYU5381,2016,23.2031,False,No apta como FAAP
+nit,OCPYU5381,2017,2.161,False,Potable - Excelente
+nit,OCPYU5381,2018,1.34905,False,Potable - Excelente
+nit,OCPYU5381,2020,5.8512,False,Potable - Buena calidad
+nit,OCPYU5382,2016,2.8629,False,Potable - Excelente
+nit,OCPYU5382,2017,2.9332,False,Potable - Excelente
+nit,OCPYU5382,2018,2.8623,False,Potable - Excelente
+nit,OCPYU5382,2019,4.5138,False,Potable - Excelente
+nit,OCPYU5382,2020,0.2457,False,Potable - Excelente
+nit,OCPYU5633,2019,2.1124,False,Potable - Excelente
+nit,OCPYU5633,2020,1.7593,False,Potable - Excelente
+nit,OCPYU6384,2019,2.4676,False,Potable - Excelente
+nit,OCPYU6384,2020,3.0824,False,Potable - Excelente
+nit,OCPYU6385,2019,8.8938,False,Potable - Buena calidad
+nit,OCPYU6385,2020,1.4191,False,Potable - Excelente
+nit,OCPYU6386,2019,6.45,False,Potable - Buena calidad
+nit,OCPYU6386,2020,3.4086,False,Potable - Excelente
+nit,OCPYU6386,2022,9.59,False,Potable - Buena calidad
+nit,OCPYU6387,2019,5.6861,False,Potable - Buena calidad
+nit,OCPYU6387,2020,6.3556,False,Potable - Buena calidad
+nit,OCPYU6388,2019,6.7482,False,Potable - Buena calidad
+nit,OCPYU6388,2020,7.8526,False,Potable - Buena calidad
+nit,OCPYU6389,2019,1.3787,False,Potable - Excelente
+nit,OCPYU6389,2020,9.1713,False,Potable - Buena calidad
+nit,OCPYU6390,2019,0.8486,False,Potable - Excelente
+nit,OCPYU6390,2020,0.0504,False,Potable - Excelente
+nit,OCPYU6390,2021,27.4822,False,No apta como FAAP
+nit,OCPYU6390,2022,23.118,False,No apta como FAAP
+nit,OCPYU6391,2019,2.3313,False,Potable - Excelente
+nit,OCPYU6391,2020,3.1021,False,Potable - Excelente
+nit,OCPYU6392,2019,1.1733,False,Potable - Excelente
+nit,OCPYU6392,2020,2.5313,False,Potable - Excelente
+nit,OCPYU6393,2019,5.5823,False,Potable - Buena calidad
+nit,OCPYU6393,2020,5.3124,False,Potable - Buena calidad
+nit,OCPYU6394,2019,8.121,False,Potable - Buena calidad
+nit,OCPYU6394,2020,6.0638,False,Potable - Buena calidad
+nit,OCPYU6395,2019,0.9359,False,Potable - Excelente
+nit,OCPYU6395,2020,1.3221,False,Potable - Excelente
+nit,OCPYU6396,2019,5.2206,False,Potable - Buena calidad
+nit,OCPYU6396,2020,4.267,False,Potable - Excelente
+nit,OCPYU6396,2022,10.438,False,Potable - Buena calidad
+nit,OCPYU6397,2019,0.2957,False,Potable - Excelente
+nit,OCPYU6397,2020,0.0793,False,Potable - Excelente
+nit,OCPYU6397,2022,3.333,False,Potable - Excelente
+nit,OCPYU6398,2019,9.5307,False,Potable - Buena calidad
+nit,OCPYU6398,2020,8.5025,False,Potable - Buena calidad
+nit,OCPYU6399,2019,7.2483,False,Potable - Buena calidad
+nit,OCPYU6399,2020,3.1315,False,Potable - Excelente
+nit,OCPYU6400,2019,0.5857,False,Potable - Excelente
+nit,OCPYU6400,2020,0.0307,False,Potable - Excelente
+nit,OCPYU6401,2019,1.5818,False,Potable - Excelente
+nit,OCPYU6401,2020,1.7072,False,Potable - Excelente
+nit,OCPYU6401,2022,17.857,False,No apta como FAAP
+nit,OCPYU6402,2019,0.5998,False,Potable - Excelente
+nit,OCPYU6402,2020,2.0863,False,Potable - Excelente
+nit,OCPYU6402,2022,4.314,False,Potable - Excelente
+nit,OCPYU6403,2019,1.7742,False,Potable - Excelente
+nit,OCPYU6403,2020,2.0577,False,Potable - Excelente
+nit,OCPYU6404,2019,8.8753,False,Potable - Buena calidad
+nit,OCPYU6404,2020,1.1463,False,Potable - Excelente
+nit,OCPYU6405,2019,2.1197,False,Potable - Excelente
+nit,OCPYU6405,2020,3.6025,False,Potable - Excelente
+nit,OCPYU6405,2021,24.1919,False,No apta como FAAP
+nit,OCPYU6405,2022,35.333,False,No apta como FAAP
+nit,OCPYU6406,2019,2.2117,False,Potable - Excelente
+nit,OCPYU6406,2020,3.0264,False,Potable - Excelente
+nit,OCPYU6406,2022,10.772,False,Potable - Buena calidad
+nit,OCPYU6407,2019,1.2737,False,Potable - Excelente
+nit,OCPYU6407,2020,1.0924,False,Potable - Excelente
+nit,OCPYU6408,2019,1.4349,False,Potable - Excelente
+nit,OCPYU6408,2020,1.9008,False,Potable - Excelente
+nit,OCPYU6409,2019,1.6776,False,Potable - Excelente
+nit,OCPYU6409,2020,2.0219,False,Potable - Excelente
+nit,OCPYU6409,2022,7.778,False,Potable - Buena calidad
+nit,OCPYU6410,2019,7.6719,False,Potable - Buena calidad
+nit,OCPYU6410,2020,4.9884,False,Potable - Excelente
+nit,OCPYU6411,2019,4.6103,False,Potable - Excelente
+nit,OCPYU6411,2020,5.0916,False,Potable - Buena calidad
+nit,OCPYU6412,2019,4.3436,False,Potable - Excelente
+nit,OCPYU6412,2020,1.0662,False,Potable - Excelente
+nit,OCPYU6413,2019,2.0389,False,Potable - Excelente
+nit,OCPYU6413,2020,5.3642,False,Potable - Buena calidad
+nit,OCPYU6414,2019,7.055,False,Potable - Buena calidad
+nit,OCPYU6414,2020,4.1412,False,Potable - Excelente
+nit,OCPYU6414,2022,17.402,False,No apta como FAAP
+nit,OCPYU6415,2019,4.7309,False,Potable - Excelente
+nit,OCPYU6415,2020,5.0519,False,Potable - Buena calidad
+nit,OCPYU6415,2022,14.757,False,No apta como FAAP
+nit,OCPYU6416,2019,1.2168,False,Potable - Excelente
+nit,OCPYU6416,2020,4.6785,False,Potable - Excelente
+nit,OCPYU6417,2019,5.9815,False,Potable - Buena calidad
+nit,OCPYU6417,2020,0.5953,False,Potable - Excelente
+nit,OCPYU6418,2019,4.8911,False,Potable - Excelente
+nit,OCPYU6418,2020,3.5221,False,Potable - Excelente
+nit,OCPYU6418,2022,4.755,False,Potable - Excelente
+nit,OCPYU6419,2019,3.9408,False,Potable - Excelente
+nit,OCPYU6419,2020,3.704,False,Potable - Excelente
+nit,OCPYU6420,2019,5.6125,False,Potable - Buena calidad
+nit,OCPYU6420,2020,0.1911,False,Potable - Excelente
+nit,OCPYU6420,2022,13.374,False,No apta como FAAP
+nit,OCPYU6421,2019,3.8952,False,Potable - Excelente
+nit,OCPYU6421,2020,0.8176,False,Potable - Excelente
+nit,OCPYU6424,2019,1.6159,False,Potable - Excelente
+nit,OCPYU6424,2020,3.8628,False,Potable - Excelente
+nit,OCPYU6425,2019,5.0094,False,Potable - Buena calidad
+nit,OCPYU6425,2020,3.2185,False,Potable - Excelente
+nit,OCPYU6426,2019,7.8344,False,Potable - Buena calidad
+nit,OCPYU6426,2020,9.7972,False,Potable - Buena calidad
+nit,OCPYU6426,2022,26.494,False,No apta como FAAP
+nit,OCPYU6428,2019,4.7402,False,Potable - Excelente
+nit,OCPYU6428,2020,5.1756,False,Potable - Buena calidad
+nit,OCPYU6429,2019,4.7619,False,Potable - Excelente
+nit,OCPYU6429,2020,5.3474,False,Potable - Buena calidad
+nit,OCPYU6430,2019,1.5036,False,Potable - Excelente
+nit,OCPYU6430,2020,2.1781,False,Potable - Excelente
+nit,OCPYU6431,2019,9.1414,False,Potable - Buena calidad
+nit,OCPYU6431,2020,7.6636,False,Potable - Buena calidad
+nit,OCPYU6433,2019,5.0283,False,Potable - Buena calidad
+nit,OCPYU6433,2020,5.7089,False,Potable - Buena calidad

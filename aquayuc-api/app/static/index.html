@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>AquaYuc · Agua subterránea en Yucatán</title>
+<link rel="stylesheet" href="style.css"></head><body>
+<div class="ban">Datos oficiales CONAGUA · Calidad del Agua Subterránea 2012-2025 (CASUB) y Tablas 24-25 · solo Yucatán · revisión humana requerida</div>
+<header><h1>AQUAYUC · PANEL DE AGUA SUBTERRÁNEA<small>Yucatán: nitratos, metales pesados y coliformes fecales (presencia de heces)</small></h1>
+<div class="chips"><span class="chip">SOLO LECTURA</span><span class="chip">FUENTE: CONAGUA</span><span class="chip" id="cn"></span></div></header>
+<main>
+<div class="card noprint"><div class="row">
+<label>Municipio<select id="mu"><option value="">Todos</option></select></label>
+<label>Tipo de sitio<select id="sb"><option value="">Todos</option></select></label>
+<label>Indicador<select id="pm"></select></label>
+<button id="pr">Reporte imprimible</button></div></div>
+<div class="tabs noprint" id="tabs"><button data-t="evo" class="on">Evolución anual</button><button data-t="cal">Calidad 2012-2025</button><button data-t="mapa">Mapa</button><button data-t="rev">Semáforo y revisión</button></div>
+<div id="app"></div>
+<div class="card"><h2>Alcance y limitaciones</h2><p class="note" style="margin:0">Fuente: CONAGUA, base «Calidad del Agua Subterránea 2012-2025» (hoja CASUB), filtrada a ESTADO = YUCATÁN (121 sitios: pozos y cenotes). La pestaña «Calidad 2012-2025» usa un único valor por sitio para todo el periodo. La evolución anual (2012-2022) solo existe para nitratos y coliformes fecales y proviene de las Tablas 25 y 24 de CONAGUA, transcritas de capturas y validadas contra la clasificación oficial; los sitios se asignan a Yucatán por su clave en la base CASUB. Las clasificaciones, criterios y semáforo son los publicados por CONAGUA; el panel no calcula límites propios. «&lt;» indica un valor por debajo del límite de detección. «—» significa sin dato. FAAP: fuente de abastecimiento de agua potable.</p></div>
+</main>
+<script src="app.js"></script></body></html>
